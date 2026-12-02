@@ -1,1 +1,0 @@
-# askora-rag-pdf-assistant
